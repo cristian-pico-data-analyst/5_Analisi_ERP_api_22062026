@@ -1,0 +1,8 @@
+fastapi
+ipykernel
+uvicorn
+numpy
+pyodbc 
+pandas 
+pydantic
+sqlalchemy
